@@ -7,7 +7,13 @@
   "weakColor": "#8F9779",
   "radarColor": "#6B7A3A",
   "growingAnimation": true,
-  "contribColors": ["#E6E0CC", "#C3B091", "#8A8F5A", "#6B7A3A", "#3E4A1E"],
+  "contribColors": [
+    "#E6E0CC",
+    "#C3B091",
+    "#8A8F5A",
+    "#6B7A3A",
+    "#3E4A1E"
+  ],
   "darkMode": {
     "type": "normal",
     "backgroundColor": "#0D1117",
@@ -15,6 +21,28 @@
     "strongColor": "#C3B091",
     "weakColor": "#8F9779",
     "radarColor": "#8A9A4A",
-    "contribColors": ["#1F2516", "#3E4A1E", "#5B6B2C", "#8A9A4A", "#C3B091"]
+    "contribColors": [
+      "#1F2516",
+      "#3E4A1E",
+      "#5B6B2C",
+      "#8A9A4A",
+      "#C3B091"
+    ],
+    "l10n": {
+      "commit": "Commits",
+      "repo": "Repos",
+      "review": "Reviews",
+      "pullreq": "PRs",
+      "issue": "Issues",
+      "contrib": "contribuições"
+    }
+  },
+  "l10n": {
+    "commit": "Commits",
+    "repo": "Repos",
+    "review": "Reviews",
+    "pullreq": "PRs",
+    "issue": "Issues",
+    "contrib": "contribuições"
   }
 }
